@@ -1,0 +1,8 @@
+﻿tanggal,prediksi_jumlah_penumpang,kapasitas_bus,headway_menit,waktu_putaran_menit,jam_operasi_per_hari,armada_berdasarkan_headway,jumlah_putaran_per_bus,kapasitas_layanan_per_bus,armada_tersedia,armada_berdasarkan_permintaan,kebutuhan_armada,selisih_armada,estimasi_kapasitas_layanan,kapasitas_armada_tersedia,status_armada,status_kapasitas
+2026-12-18,784501,80,10.0,60.0,18.0,6,18,1440,1,545,545,-544,784800,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi
+2026-12-19,625902,80,10.0,60.0,18.0,6,18,1440,1,435,435,-434,626400,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi
+2026-12-20,543429,80,10.0,60.0,18.0,6,18,1440,1,378,378,-377,544320,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi
+2026-12-21,794630,80,10.0,60.0,18.0,6,18,1440,1,552,552,-551,794880,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi
+2026-12-22,813288,80,10.0,60.0,18.0,6,18,1440,1,565,565,-564,813600,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi
+2026-12-23,806364,80,10.0,60.0,18.0,6,18,1440,1,560,560,-559,806400,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi
+2026-12-24,801437,80,10.0,60.0,18.0,6,18,1440,1,557,557,-556,802080,1440,Armada tersedia mengalami kekurangan,Kapasitas layanan belum mencukupi

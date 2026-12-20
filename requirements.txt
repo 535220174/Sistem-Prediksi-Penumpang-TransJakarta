@@ -1,0 +1,9 @@
+streamlit
+xgboost
+scikit-learn
+joblib
+numpy
+pandas
+openpyxl
+xlrd
+altair

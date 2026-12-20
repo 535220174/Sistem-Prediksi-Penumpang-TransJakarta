@@ -1,0 +1,22 @@
+{
+    "RMSE": 106955.06346124993,
+    "MAE": 66858.6328125,
+    "MSE": 11439385600.0,
+    "R2": 0.5401866436004639,
+    "jenis_evaluasi": "One-step-ahead pada seluruh data uji 20%",
+    "metode_tuning": "GridSearchCV",
+    "metode_prediksi": "Fitur historis aktual pada setiap tanggal pengujian",
+    "metode_validasi": "TimeSeriesSplit",
+    "jumlah_fold": 3,
+    "jumlah_kombinasi_parameter": 16,
+    "RMSE_validasi_terbaik": 161008.21875,
+    "parameter_terbaik": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "min_child_weight": 3,
+        "n_estimators": 100,
+        "subsample": 0.8
+    },
+    "sumber_fitur_historis": "Nilai aktual historis digunakan untuk membentuk lag dan rolling pada setiap tanggal pengujian (one-step-ahead)."
+}
