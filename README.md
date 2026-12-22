@@ -96,7 +96,7 @@ git clone https://github.com/535220174/Sistem-Prediksi-Penumpang-TransJakarta.gi
 
 Sekarang pengguna bisa langsung menyalin perintah tersebut tanpa mengganti `USERNAME` atau `REPOSITORY`.
 
-**Link repository:** <Link url="https://github.com/535220174/Sistem-Prediksi-Penumpang-TransJakarta" title="Sistem-Prediksi-Penumpang-TransJakarta"/>.
+**Link repository:** https://github.com/535220174/Sistem-Prediksi-Penumpang-TransJakarta
 
 ### Langkah 2 — Buka Folder Program
 
