@@ -51,7 +51,7 @@ Skripsi/
 ├── app_terintegrasi.py
 ├── requirements.txt
 ├── README.md
-├── MANUAL_PENGGUNAAN.pdf
+├── MANUAL_PROGRAM.md
 │
 ├── dataset/
 │   └── dataset_transjakarta.xlsx
@@ -157,7 +157,17 @@ Apabila browser tidak terbuka secara otomatis, akses alamat lokal yang ditampilk
 http://localhost:8501
 ```
 
-## 9. Tahapan Penggunaan Aplikasi
+## 9. Link Akses Aplikasi
+
+Aplikasi telah dipublikasikan menggunakan Streamlit Community Cloud dan dapat diakses secara daring melalui tautan berikut:
+
+**Link Aplikasi:**
+
+https://sistem-prediksi-penumpang-transjakarta.streamlit.app/
+
+Pengguna dapat mengakses aplikasi melalui web browser tanpa perlu menjalankan program secara lokal. Untuk menjalankan aplikasi pada komputer sendiri, pengguna dapat mengikuti petunjuk instalasi dan menjalankan program yang telah dijelaskan pada bagian sebelumnya.
+
+## 10. Tahapan Penggunaan Aplikasi
 
 Berikut merupakan urutan penggunaan aplikasi:
 
@@ -174,7 +184,7 @@ Berikut merupakan urutan penggunaan aplikasi:
 11. Gunakan menu **Rekomendasi Layanan** untuk menghitung kebutuhan armada berdasarkan parameter operasional.
 12. Lihat dan unduh hasil proses melalui menu **File Hasil**.
 
-## 10. Output Program
+## 11. Output Program
 
 Program menghasilkan beberapa file yang disimpan pada folder `hasil_xgboost/`.
 
@@ -187,7 +197,7 @@ File hasil dapat berupa:
 
 File tersebut dapat dilihat dan diunduh melalui menu **File Hasil** pada aplikasi.
 
-## 11. Penanganan Kendala
+## 12. Penanganan Kendala
 
 Apabila aplikasi tidak dapat dijalankan, periksa beberapa hal berikut:
 
@@ -211,7 +221,7 @@ Pastikan file menggunakan format Excel dan memiliki nama kolom sesuai ketentuan 
 
 Jalankan tahapan pelatihan model melalui menu **Jalankan Training** terlebih dahulu.
 
-## 12. Informasi Pengembang
+## 13. Informasi Pengembang
 
 **Nama Program:** Sistem Prediksi Jumlah Penumpang Transjakarta Menggunakan XGBoost Regression
 
@@ -221,6 +231,6 @@ Jalankan tahapan pelatihan model melalui menu **Jalankan Training** terlebih dah
 
 **Metode:** XGBoost Regression
 
-**Jenis Aplikasi:** Aplikasi berbasis web lokal
+**Jenis Aplikasi:** Aplikasi berbasis web menggunakan Streamlit yang dapat dijalankan secara lokal maupun diakses secara daring melalui Streamlit Community Cloud.
 
 **Tujuan:** Melakukan prediksi jumlah penumpang Transjakarta dan memberikan perhitungan rekomendasi penyediaan layanan bus berdasarkan parameter operasional.
