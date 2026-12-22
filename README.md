@@ -91,10 +91,12 @@ Unduh repository melalui GitHub dengan memilih menu **Code → Download ZIP**, k
 Alternatif lainnya, gunakan perintah berikut melalui terminal:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/535220174/Sistem-Prediksi-Penumpang-TransJakarta.git
 ```
 
-Ganti `USERNAME/REPOSITORY` dengan alamat repository GitHub yang digunakan.
+Sekarang pengguna bisa langsung menyalin perintah tersebut tanpa mengganti `USERNAME` atau `REPOSITORY`.
+
+**Link repository:** <Link url="https://github.com/535220174/Sistem-Prediksi-Penumpang-TransJakarta" title="Sistem-Prediksi-Penumpang-TransJakarta"/>.
 
 ### Langkah 2 — Buka Folder Program
 
